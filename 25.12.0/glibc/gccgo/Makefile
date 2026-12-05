@@ -85,7 +85,7 @@ endef
 
 define Package/libquadmath
 $(call Package/gcc/Default)
-  DEPENDS:=@TARGET_x86||TARGET_x86_64 +libgcc
+  DEPENDS:=+libgcc
   TITLE:=Quadmath support library
   ABI_VERSION:=1
 endef
