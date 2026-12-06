@@ -105,7 +105,6 @@ GCC_CONFIGURE:= \
 		--with-gnu-ld \
 		--enable-target-optspace \
 		--enable-libgomp \
-		--enable-quadmath \
 		--disable-libmudflap \
 		--disable-multilib \
 		--disable-libmpx \
